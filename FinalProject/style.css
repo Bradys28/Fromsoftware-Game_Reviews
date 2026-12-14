@@ -127,6 +127,12 @@ button:hover {
     overflow-wrap: anywhere;
 }
 
+@media (min-width: 551px) {
+    article h3, article p {
+        margin-left: 180px;
+    }
+}
+
 @media (max-width: 550px) {
     article img {
         float: none;

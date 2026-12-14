@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ratings | FromSoftware Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>FromSoftware Games</h1>
+  <nav>
+    <a href="index.html">Game Reviews</a>
+    <a href="images.html">Game Art</a>
+    <a href="ratings.html" aria-current="page">Ratings</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Ratings</h2>
+  <table>
+    <caption>Scores out of 10</caption>
+    <tr><th>Game</th><th>Combat</th><th>World</th></tr>
+    <tr><th>Elden Ring</th><td>9</td><td>10</td></tr>
+    <tr><th>Sekiro</th><td>10</td><td>8</td></tr>
+    <tr><th>Dark Souls III</th><td>8</td><td>9</td></tr>
+  </table>
+  <h3>Rate a Game</h3>
+  <form onsubmit="showRating(); return false;">
+    <label>Game
+      <select id="game">
+        <option>Elden Ring</option>
+        <option>Sekiro</option>
+        <option>Dark Souls III</option>
+      </select>
+    </label>
+    <label>Score out of 10
+      <input id="score" type="number" min="1" max="10" required>
+    </label>
+    <label>Your review
+      <textarea id="review" rows="3" required></textarea>
+    </label>
+    <button>Show My Rating</button>
+    <p id="result" aria-live="polite"></p>
+  </form>
+  <script src="script.js"></script>
+</main>
+
+<footer>Artwork from Steam</footer>
+</body>
+</html>

@@ -17,6 +17,10 @@ header, footer {
     padding: 16px;
 }
 
+footer {
+    margin-top: auto;
+}
+
 h1 {
     margin: 0 0 10px;
     color: #f1d18a;
@@ -65,8 +69,9 @@ article img {
     margin: 20px 20px 6px 0;
 }
 
-#result {
-    color: #f1d18a;
+table {
+    width: 100%;
+    border-collapse: collapse;
 }
 
 th, td {
@@ -75,15 +80,35 @@ th, td {
     text-align: center;
 }
 
-textarea {
-    width: 100%;
-    height: 120px;
+th {
+    background-color: #14351f;
+}
+
+caption {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+input, select, textarea, button {
+    display: block;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font: inherit;
+    background-color: #14351f;
+    color: white;
+    border: 1px solid #ae8842;
+    border-radius: 0;
     box-sizing: border-box;
 }
 
 input, select {
     width: 200px;
-    box-sizing: border-box;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
 }
 
 button {
@@ -93,7 +118,12 @@ button {
     padding: 10px 20px;
 }
 
+button:hover {
+    background-color: #d4af65;
+}
+
 #result {
+    color: #f1d18a;
     overflow-wrap: anywhere;
 }
 
@@ -112,7 +142,4 @@ button {
     nav a {
         margin: 0 4px;
     }
-}
-footer {
-    margin-top: auto;
 }
